@@ -1,0 +1,14 @@
+{
+  "name": "stepanov-practice-4",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "events": "node events-demo.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "chalk": "^5.4.1"
+  }
+}
