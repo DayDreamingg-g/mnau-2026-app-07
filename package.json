@@ -1,14 +1,10 @@
 {
-  "name": "stepanov-practice-4",
-  "version": "1.0.0",
+  "name": "stepanov-practice-7",
   "private": true,
-  "type": "module",
   "scripts": {
-    "start": "node index.js",
-    "events": "node events-demo.js"
+    "start": "node mongo_setup.js"
   },
   "dependencies": {
-    "express": "^5.1.0",
-    "chalk": "^5.4.1"
+    "mongodb": "^6.13.0"
   }
 }
